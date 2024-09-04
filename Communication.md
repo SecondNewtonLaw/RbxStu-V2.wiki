@@ -209,5 +209,21 @@ type ScheduleLuauResponsePacket = PacketBase & {
 }
 ```
 
+---
+
+### SetScriptSourceAccessPacket
+
+`🛡️ Security`
+
+```luau
+local SetScriptSourceAccessPacketFlags = {
+    DisallowSourceAccess = 0x0,     -- 0b0
+    AllowSourceAccess = 0x1,        -- 0b1
+}
+
+type SetScriptSourceAccessPacket = PacketBase & {}
+```
+
+
 Those are all documented packets for RbxStu V2.
 
